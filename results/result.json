@@ -1,0 +1,17 @@
+{
+ "name": "edge_shufflenet",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.9074,
+ "chance": 0.7225,
+ "first10_loss": 3.37172,
+ "last10_loss": 0.36689,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:50",
+ "notes": "ShuffleNet V2 1.0x (Ma et al. 2018), torchvision; shufflenet_v2_x1_0, 1.3 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.8415; 26716 / 6699 crops; seed 777"
+}
